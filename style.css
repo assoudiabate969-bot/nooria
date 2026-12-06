@@ -8,15 +8,15 @@ html {
     scroll-behavior: smooth;
 }
 .im{
-    border: #eee9e1;
-    display: inline;
+    border:1px solid; #eee9e1;
+    display: inline-block;
     background-image: url(Logo/logo1.jpg);
     width: 50px;
     height: 50px;
     background-repeat: no-repeat;
     background-size: cover;
     display: inline;
-    margin-left: -490px;
+    margin-left: 10px;
 
     animation: leylaDeplace 3s 1s infinite; 
     
